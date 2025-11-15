@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core">
+<h:head>
+    <title>Dato6 - Comentarios</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+    <style>
+        body {
+            background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .section {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 40px 30px;
+            border-radius: 20px;
+            background-color: rgba(255,255,255,0.95);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 30px;
+            text-align: center;
+            color: #333;
+        }
+
+        .comment-card {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            padding: 20px;
+            border-radius: 15px;
+            background-color: #f1f3f5;
+            transition: transform 0.3s;
+        }
+
+        .comment-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .user-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin-right: 20px;
+            object-fit: cover;
+        }
+
+        .comment-text {
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        .user-name {
+            font-weight: bold;
+            color: #333;
+        }
+
+        .social-icon {
+            margin-left: 5px;
+            color: #1da1f2;
+        }
+    </style>
+</h:head>
+
+<h:body>
+    <div class="section">
+        <div class="section-title">💬 Comentarios sobre mi Trabajo</div>
+
+        <div class="comment-card">
+            <img src="https://images.unsplash.com/photo-1502764613149-7f1d229e230f" class="user-img" alt="Usuario 1"/>
+            <div class="comment-text">
+                <span class="user-name">@juanperez</span> <i class="fab fa-tiktok social-icon"></i> <br/>
+                "Su sesión de fotos para mi cumpleaños fue increíble. ¡Muy recomendable!"
+            </div>
+        </div>
+
+        <div class="comment-card">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2" class="user-img" alt="Usuario 2"/>
+            <div class="comment-text">
+                <span class="user-name">María López</span> <i class="fab fa-facebook social-icon"></i> <br/>
+                "Trabajo profesional y creativo. Capturó cada detalle de nuestro evento."
+            </div>
+        </div>
+
+        <div class="comment-card">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330" class="user-img" alt="Usuario 3"/>
+            <div class="comment-text">
+                <span class="user-name">Carlos M.</span> <i class="fab fa-tiktok social-icon"></i> <br/>
+                "Sesión de fotos espectacular. Siempre atento y creativo."
+            </div>
+        </div>
+
+        <h:form>
+            <h:commandButton value="Volver a Inicio" action="Dato3?faces-redirect=true" styleClass="btn btn-primary btn-block mt-3"/>
+        </h:form>
+    </div>
+</h:body>
+</html>

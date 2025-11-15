@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html">
+
+<h:head>
+    <title>Área de Triángulo</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #43cea2, #185a9d);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .triangle-box {
+            background-color: #ffffffcc;
+            border-radius: 20px;
+            padding: 40px;
+            width: 450px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        .triangle-box h2 {
+            color: #185a9d;
+            margin-bottom: 30px;
+        }
+
+        .btn-calc {
+            background-color: #43cea2;
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-calc:hover {
+            background-color: #185a9d;
+        }
+
+        #resultado {
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-align: center;
+            color: #185a9d;
+        }
+
+        canvas {
+            margin-top: 20px;
+            border: 1px solid #185a9d;
+            border-radius: 10px;
+        }
+    </style>
+
+    <script type="text/javascript">
+        function calcularArea() {
+            var base = parseFloat(document.getElementById("base").value) || 0;
+            var altura = parseFloat(document.getElementById("altura").value) || 0;
+            var area = 0.5 * base * altura;
+            document.getElementById("resultado").value = area;
+
+            // Dibujar triángulo
+            var canvas = document.getElementById("trianguloCanvas");
+            var ctx = canvas.getContext("2d");
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            // Ajustar escala para que se vea dentro del canvas
+            var scaleX = canvas.width / (base + 20);
+            var scaleY = canvas.height / (altura + 20);
+            var offsetX = 10;
+            var offsetY = canvas.height - 10;
+
+            ctx.beginPath();
+            ctx.moveTo(offsetX, offsetY); // Punto inferior izquierdo
+            ctx.lineTo(offsetX + base * scaleX, offsetY); // Punto inferior derecho
+            ctx.lineTo(offsetX, offsetY - altura * scaleY); // Punto superior izquierdo
+            ctx.closePath();
+
+            // Relleno y borde
+            ctx.fillStyle = "#43cea2aa";
+            ctx.fill();
+            ctx.strokeStyle = "#185a9d";
+            ctx.lineWidth = 3;
+            ctx.stroke();
+
+            // Mostrar área en el triángulo
+            ctx.fillStyle = "#185a9d";
+            ctx.font = "16px Arial";
+            ctx.fillText("Área: " + area, offsetX + (base * scaleX)/4, offsetY - (altura * scaleY)/2);
+        }
+    </script>
+</h:head>
+
+<h:body>
+    <div class="triangle-box">
+        <h2>Área de un Triángulo</h2>
+
+        <div class="mb-3">
+            <input id="base" type="text" class="form-control" placeholder="Base"/>
+        </div>
+
+        <div class="mb-3">
+            <input id="altura" type="text" class="form-control" placeholder="Altura"/>
+        </div>
+
+        <div class="d-grid gap-2 mb-3">
+            <button type="button" class="btn btn-calc" onclick="calcularArea()">Calcular Área</button>
+        </div>
+
+        <div>
+            <input id="resultado" type="text" readonly="readonly" class="form-control" placeholder="Resultado"/>
+        </div>
+
+        <canvas id="trianguloCanvas" width="400" height="200"></canvas>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</h:body>
+</html>

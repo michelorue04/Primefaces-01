@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html">
+
+<h:head>
+    <title>Página principal</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"/>
+    <style>
+        body {
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .container-box {
+            background-color: rgba(255, 255, 255, 0.15);
+            padding: 50px 40px;
+            border: 4px solid #fff;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            font-size: 3rem;
+            color: #fff;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+            margin-bottom: 40px;
+        }
+
+        .button-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .btn-custom {
+            width: 300px;
+            font-size: 1.5rem;
+            padding: 15px;
+            font-weight: bold;
+            background: linear-gradient(45deg, #6a11cb, #2575fc);
+            color: #fff;
+            border: none;
+            border-radius: 12px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn-custom:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+        }
+    </style>
+</h:head>
+
+<h:body>
+    <h:form>
+        <div class="container-box">
+            <h2>Bienvenido</h2>
+
+            <div class="button-container">
+                <h:commandButton value="Ir a Suma"
+                                 action="suma?faces-redirect=true"
+                                 styleClass="btn btn-custom" />
+
+                <h:commandButton value="Calcular area 1"
+                                 action="index?faces-redirect=true"
+                                 styleClass="btn btn-custom" />
+
+                <h:commandButton value="Calcular area 2"
+                                 action="triangulo?faces-redirect=true"
+                                 styleClass="btn btn-custom" />
+
+                <h:commandButton value="Calcular suma"
+                                 action="resultado?faces-redirect=true"
+                                 styleClass="btn btn-custom" />
+
+                <h:commandButton value="Visitar la pagina oficial del ccreador"
+                                 action="Pagina/Dato1?faces-redirect=true"
+                                 styleClass="btn btn-custom" />
+            </div>
+        </div>
+    </h:form>
+</h:body>
+
+</html>

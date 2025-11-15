@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core"
+      xmlns:p="primefaces">
+
+<h:head>
+    <title>Login</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"/>
+    <style>
+        /* Loader circular */
+        #loader {
+            border: 8px solid #f3f3f3;
+            border-top: 8px solid #3498db;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            animation: spin 1s linear infinite;
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1000;
+        }
+
+        @keyframes spin {
+            0% { transform: translate(-50%, -50%) rotate(0deg); }
+            100% { transform: translate(-50%, -50%) rotate(360deg); }
+        }
+
+        body.loading { overflow: hidden; }
+
+        /* Fondo colorido degradado */
+        body {
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Estilo del panel */
+        .login-panel {
+            background-color: rgba(255,255,255,0.95);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            width: 350px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .login-panel:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+
+        .login-panel h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        .btn-primary {
+            width: 100%;
+            font-weight: bold;
+            background: linear-gradient(45deg, #ff416c, #ff4b2b);
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(45deg, #ff4b2b, #ff416c);
+        }
+    </style>
+</h:head>
+
+<h:body>
+
+    <h:form id="loginForm">
+        <div class="login-panel">
+            <h2>Iniciar Sesión</h2>
+
+            <p:messages id="msgs" showDetail="true" closable="true"/>
+
+            <p:outputLabel for="usuario" value="Usuario:" class="font-weight-bold"/>
+            <p:inputText id="usuario" value="#{loginBean.usuario}" required="true" styleClass="form-control"/>
+
+            <br/>
+
+            <p:outputLabel for="password" value="Contraseña:" class="font-weight-bold"/>
+            <p:password id="password" value="#{loginBean.password}" required="true" styleClass="form-control"/>
+
+            <br/>
+
+            <p:commandButton value="Bienvenida" 
+                             action="#{loginBean.iniciarSesion}" 
+                             onclick="showLoader()"
+                             update="msgs"
+                             styleClass="btn btn-primary"/>
+        </div>
+    </h:form>
+
+    <!-- Loader -->
+    <div id="loader"></div>
+
+    <script>
+    function showLoader() {
+        document.getElementById('loader').style.display = 'block';
+        document.body.classList.add('loading');
+
+        // Esperar 3 segundos y luego ir a Dato2.xhtml
+        setTimeout(function(){
+            window.location.href = 'Dato2.xhtml';
+        }, 3000);
+
+        return false;
+    }
+    </script>
+
+</h:body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core">
+<h:head>
+    <title>Dato3 - Fotografía Profesional</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"/>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+        }
+
+        .section {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 60px 30px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 30px;
+            color: #fff;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+        }
+
+        .section-text {
+            font-size: 1.2rem;
+            color: #fff;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .grid-img {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .grid-img img {
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+
+        .grid-img img:hover {
+            transform: scale(1.1);
+        }
+
+        .large-img {
+            width: 250px;
+            height: auto;
+        }
+
+        .small-img {
+            width: 150px;
+            height: auto;
+        }
+
+        .bg-history { background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%); }
+        .bg-about { background: linear-gradient(135deg, #ff7e5f 0%, #feb47b 100%); }
+        .bg-promo { background: linear-gradient(135deg, #43cea2 0%, #185a9d 100%); }
+        .bg-contact { background: linear-gradient(135deg, #ff512f 0%, #dd2476 100%); }
+
+        .btn-contact {
+            font-size: 1.2rem;
+            padding: 12px 25px;
+            margin-top: 20px;
+        }
+    </style>
+</h:head>
+
+<h:body>
+
+    <!-- HISTORIA -->
+    <div class="section bg-history">
+        <div class="section-title">Historia de la Fotografía</div>
+        <div class="section-text">
+            Desde hace más de <strong>180 años</strong>, la fotografía ha evolucionado transformando la forma en que capturamos momentos.  
+            Cada imagen preserva emociones y recuerdos que permanecen para siempre.  
+            Nuestro trabajo combina técnica, creatividad y pasión en cada disparo.
+        </div>
+        <div class="grid-img">
+            <img class="large-img" src="https://i.pinimg.com/736x/fe/f0/83/fef0833efb2be10aeee9acacc78b4de7.jpg" alt="Historia 1"/>
+            <img class="large-img" src="https://i.pinimg.com/736x/1c/63/14/1c631427b0ea6121ba4295a0a5ae76cd.jpg" alt="Historia 2"/>
+            <img class="small-img" src="https://i.pinimg.com/736x/e2/a6/5d/e2a65d23bea44eae43bd4c5965e4ff56.jpg" alt="Historia 3"/>
+            <img class="small-img" src="https://i.pinimg.com/736x/fa/60/a6/fa60a6fdd70817e899c0388e05812eb1.jpg" alt="Historia 4"/>
+            <img class="small-img" src="https://i.pinimg.com/736x/68/43/a3/6843a372c9b0d58ee08a9f70b6ad68c0.jpg" alt="Historia 5"/>
+        </div>
+    </div>
+
+    <!-- NOSOTROS -->
+    <div class="section bg-about">
+        <div class="section-title">Sobre Nosotros</div>
+        <div class="section-text">
+            Somos un equipo profesional de fotógrafos con <strong>1 año de experiencia</strong> capturando momentos inolvidables.  
+            Contamos con un equipo especializado en edición digital con <strong>9 meses de práctica intensiva</strong>, asegurando imágenes perfectas.  
+            Cada sesión es personalizada para bodas, retratos, paisajes y eventos corporativos.
+        </div>
+        <div class="grid-img">
+            <img class="large-img" src="https://images.unsplash.com/photo-1517841905240-472988babdf9" alt="Nosotros 1"/>
+            <img class="large-img" src="https://images.unsplash.com/photo-1499714608240-22fc6ad53fb2" alt="Nosotros 2"/>
+            <img class="small-img" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1" alt="Nosotros 3"/>
+            <img class="small-img" src="https://i.pinimg.com/736x/60/6e/f9/606ef92ae22082b9b3023a075fb5f71a.jpg" alt="Nosotros 4"/>
+            <img class="small-img" src="https://i.pinimg.com/736x/9c/73/8c/9c738c803ee06e6c6d0ee6b4994fafe2.jpg" alt="Nosotros 5"/>
+        </div>
+    </div>
+
+    <!-- PROMOCIONES -->
+    <div class="section bg-promo">
+        <div class="section-title">Promociones y Servicios</div>
+        <div class="section-text">
+            Ofrecemos sesiones personalizadas para bodas, retratos, paisajes y fotografía artística.  
+            Cada imagen se procesa con técnicas avanzadas de edición, resaltando colores, luces y emociones de manera profesional.
+        </div>
+        <div class="grid-img">
+            <img class="large-img" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Promo 1"/>
+            <img class="large-img" src="https://i.pinimg.com/736x/d3/8b/85/d38b85184e4b3e6ae45c92f59dbfee6f.jpg" alt="Promo 2"/>
+            <img class="small-img" src="https://i.pinimg.com/736x/6e/31/ad/6e31ad675e7cfcf977fa3d3561e74711.jpg" alt="Promo 3"/>
+            <img class="small-img" src="https://i.pinimg.com/736x/7d/dc/05/7ddc057d0e0f74763cc4a42a3c0e1b63.jpg" alt="Promo 4"/>
+            <img class="small-img" src="https://i.pinimg.com/736x/4b/e3/08/4be308799a60e30b975caefe8fe61ded.jpg" alt="Promo 5"/>
+        </div>
+    </div>
+
+    <!-- CONTACTO -->
+    <div class="section bg-contact">
+        <div class="section-title">Reserva Tu Sesión</div>
+        <div class="section-text">
+            Contáctanos para agendar tu sesión de fotografía profesional.  
+            Planes personalizados para bodas, retratos, eventos o paisajes.  
+            Capturamos cada instante y transformamos tus recuerdos en arte. ¡Llámanos para tu sesión hoy mismo!
+        </div>
+        <div class="grid-img">
+            <img class="large-img" src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" alt="Contacto 1"/>
+            <img class="large-img" src="https://images.unsplash.com/photo-1487412912498-0447578fcca8" alt="Contacto 2"/>
+            <img class="small-img" src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7" alt="Contacto 3"/>
+            <img class="small-img" src="https://i.pinimg.com/736x/64/ee/a4/64eea454e83451faec9a6f7a00297248.jpg" alt="Contacto 4"/>
+            <img class="small-img" src="https://i.pinimg.com/736x/4a/5d/4f/4a5d4f3c59e8449086732e5acd8176ab.jpg" alt="Contacto 5"/>
+        </div>
+        <h:form>
+            <h:commandButton value="Solicitar Sesión" action="Dato4?faces-redirect=true" styleClass="btn btn-light btn-contact"/>
+        </h:form>
+    </div>
+
+</h:body>
+</html>

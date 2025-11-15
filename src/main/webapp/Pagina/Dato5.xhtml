@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core">
+<h:head>
+    <title>Dato5 - Referencias</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+    <style>
+        body {
+            background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .section {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 40px 30px;
+            border-radius: 20px;
+            background-color: rgba(255,255,255,0.95);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 30px;
+            text-align: center;
+            color: #333;
+        }
+
+        .reference-card {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            padding: 15px;
+            border-radius: 10px;
+            background-color: #f8f9fa;
+            transition: transform 0.3s;
+        }
+
+        .reference-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .ref-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin-right: 20px;
+            object-fit: cover;
+        }
+
+        .ref-text {
+            font-size: 1.1rem;
+            color: #555;
+        }
+    </style>
+</h:head>
+
+<h:body>
+    <div class="section">
+        <div class="section-title">📜 Referencias y Recomendaciones</div>
+
+        <div class="reference-card">
+            <img src="https://images.unsplash.com/photo-1502764613149-7f1d229e230f" class="ref-img" alt="Referencia 1"/>
+            <div class="ref-text">
+                "Excelente fotógrafo, muy profesional y creativo." – Juan Pérez
+            </div>
+        </div>
+
+        <div class="reference-card">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2" class="ref-img" alt="Referencia 2"/>
+            <div class="ref-text">
+                "Su trabajo capturó cada momento de nuestro evento de manera perfecta." – María López
+            </div>
+        </div>
+
+        <div class="reference-card">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330" class="ref-img" alt="Referencia 3"/>
+            <div class="ref-text">
+                "Creativo, puntual y siempre con gran disposición para ayudar." – Carlos Martínez
+            </div>
+        </div>
+
+        <h:form>
+            <h:commandButton value="Mas" action="Dato6?faces-redirect=true" styleClass="btn btn-primary btn-block mt-3"/>
+        </h:form>
+    </div>
+</h:body>
+</html>

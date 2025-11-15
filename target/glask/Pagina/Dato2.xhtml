@@ -1,0 +1,282 @@
+<!DOCTYPE html> 
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core"
+      xmlns:p="primefaces">
+
+<h:head>
+    <style>
+         body.loading { overflow: hidden; }
+    </style>
+  
+        <!-- SECCIÓN FOTOGRAFÍAS PROMOCIONALES -->
+    <div class="seccion">
+        <div class="titulo">📸 Quieres unas Fotografías asi escribenos </div>
+        <div class="grid">
+            <div class="card">
+                <a href="https://unsplash.com/s/photos/fotografia" target="_blank">
+                    <img src="https://i.pinimg.com/736x/8d/27/0b/8d270b5f0cb926ae04ad3dd88f5f6c86.jpg" alt="Promo 1"/>
+                </a>
+                <div class="frase">“Captura momentos que venden.”</div>
+            </div>
+            <div class="card">
+                <a href="https://unsplash.com/s/photos/fotografia" target="_blank">
+                    <img src="https://i.pinimg.com/736x/7b/32/15/7b32157d433291c1dc044a3206863246.jpg" alt="Promo 2"/>
+                </a>
+                <div class="frase">“La mejor publicidad es tu propia imagen.”</div>
+            </div>
+        </div>
+    </div>
+       <div class="seccion">
+    <div class="grid">
+        <div class="card foto-promo">
+            <a href="https://unsplash.com/s/photos/fotografia" target="_blank">
+                <img src="https://i.pinimg.com/736x/9a/f9/6b/9af96bf937b27f02817ecbd350d780fd.jpg" alt="Promo 1"/>
+                <div class="texto-overlay">“Captura momentos que venden”</div>
+            </a>
+        </div>
+        <div class="card foto-promo">
+            <a href="https://unsplash.com/s/photos/fotografia" target="_blank">
+                <img src="https://i.pinimg.com/736x/cf/56/a4/cf56a4151c69ca7de1a1ee0c7e636159.jpg" alt="Promo 2"/>
+                <div class="texto-overlay">“La mejor publicidad es tu propia imagen”</div>
+            </a>
+        </div>
+        <div class="card foto-promo">
+            <a href="https://unsplash.com/s/photos/fotografia" target="_blank">
+                <img src="https://i.pinimg.com/736x/d5/51/41/d551411de6bb0ff1bd83a3f5d6a5b455.jpg" alt="Promo 3"/>
+                <div class="texto-overlay">“Deja que tus fotos hablen por ti”</div>
+            </a>
+        </div>
+    </div>
+</div>
+<div class="seccion">
+    <div class="grid">
+        <div class="card foto-promo">
+            <a href="https://unsplash.com/s/photos/fotografia" target="_blank">
+                <img src="https://i.pinimg.com/736x/e7/47/91/e747911516f71b45f63709c06b0ff332.jpg" alt="Promo 1"/>
+                <div class="texto-overlay">“Captura momentos que venden”</div>
+            </a>
+        </div>
+        <div class="card foto-promo">
+            <a href="https://unsplash.com/s/photos/fotografia" target="_blank">
+                <img src="https://i.pinimg.com/736x/1c/47/b2/1c47b2160a05bae48150a03c1c80b31b.jpg" alt="Promo 2"/>
+                <div class="texto-overlay">“La mejor publicidad es tu propia imagen”</div>
+            </a>
+        </div>
+        <div class="card foto-promo">
+            <a href="https://unsplash.com/s/photos/fotografia" target="_blank">
+                <img src="https://i.pinimg.com/736x/78/ea/79/78ea79b2318cbae43065312b462ad57f.jpg" alt="Promo 3"/>
+                <div class="texto-overlay">“Deja que tus fotos hablen por ti”</div>
+            </a>
+        </div>
+    </div>
+</div>
+
+<style>
+    .foto-promo {
+        position: relative;
+        overflow: hidden;
+        width: 300px;
+        border-radius: 15px;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .foto-promo img {
+        width: 100%;
+        display: block;
+        transition: transform 0.3s;
+    }
+    .foto-promo:hover img {
+        transform: scale(1.1);
+    }
+    .foto-promo:hover {
+        box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+    }
+    .texto-overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        color: white;
+        font-weight: bold;
+        text-align: center;
+        padding: 10px 0;
+        background: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0));
+        font-size: 16px;
+    }
+</style>
+
+    <title>Dato2 - Contenido Interesante</title>
+    <style>
+        .seccion { margin: 30px auto; width: 90%; }
+        .titulo { font-size: 24px; font-weight: bold; margin-bottom: 20px; text-align:center; }
+        .grid { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; }
+        .card { width: 250px; text-align: center; border: 1px solid #ddd; padding: 10px; border-radius: 10px; background-color: #f9f9f9; }
+        .card img { width: 100%; border-radius: 10px; }
+        .frase { margin-top: 10px; font-style: italic; }
+
+        /* Carrusel inicial */
+        .carrusel { display: flex; overflow-x: auto; gap: 10px; padding: 20px; margin-bottom: 40px; }
+        .carrusel a { flex: 0 0 auto; width: 200px; border-radius: 10px; overflow: hidden; }
+        .carrusel a img { width: 100%; display: block; }
+        .carrusel a:hover { transform: scale(1.05); transition: transform 0.3s; }
+
+        /* Botón centrado */
+        .boton-centrado { display: flex; justify-content: center; margin: 30px 0; }
+    </style>
+</h:head>
+
+<h:body>
+
+    <!-- CARRUSEL INICIAL -->
+    <div class="carrusel">
+        <a href="https://unsplash.com/s/photos/futbol" target="_blank"><img src="https://i.pinimg.com/736x/7a/f9/3f/7af93fd6d41707a98b8e4bb95c0259b4.jpg" alt="Fútbol"/></a>
+        <a href="https://unsplash.com/s/photos/matrimonio" target="_blank"><img src="https://i.pinimg.com/736x/64/4c/12/644c12ad2c02ca39c6aa2d01e2daf05d.jpg" alt="Matrimonio"/></a>
+        <a href="https://unsplash.com/s/photos/paisaje" target="_blank"><img src="https://i.pinimg.com/736x/1d/97/e2/1d97e2b1f7a746edb4d2fce977367cc8.jpg" alt="Paisaje"/></a>
+        <a href="https://unsplash.com/s/photos/seccion" target="_blank"><img src="https://i.pinimg.com/736x/1b/55/04/1b55048b02858426cd3937e0eaddf81a.jpg" alt="Sección"/></a>
+        <a href="https://unsplash.com/s/photos/cultura" target="_blank"><img src="https://i.pinimg.com/736x/23/da/77/23da7760378ff1d1e858da0a71cf8844.jpg" alt="Cultura"/></a>
+        <a href="https://unsplash.com/s/photos/amor" target="_blank"><img src="https://i.pinimg.com/736x/e6/5b/7f/e65b7f41fb2d41c12f15a08d59751383.jpg" alt="Amor"/></a>
+        <a href="https://unsplash.com/s/photos/ciudad" target="_blank"><img src="https://i.pinimg.com/736x/d6/ab/4a/d6ab4af72a7ecf28d4d60a8bfd7814be.jpg" alt="Ciudad"/></a>
+        <a href="https://unsplash.com/s/photos/fotografia" target="_blank"><img src="https://i.pinimg.com/736x/c1/17/9f/c1179f0e8f05402b3ea2bc9ae5007530.jpg" alt="Fotografía"/></a>
+    </div>
+
+    <!-- SECCIÓN FÚTBOL -->
+    <div class="seccion">
+        <div class="titulo">⚽ Fútbol Interesante</div>
+        <div class="grid">
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/2d/79/ed/2d79edd0c3927d78f65ee2688bedaf22.jpg" alt="Futbol 1"/>
+                <div class="frase">“El fútbol es la poesía del movimiento.”</div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d" alt="Futbol 2"/>
+                <div class="frase">“Donde hay fútbol, hay pasión.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/23/c8/72/23c872500d5353f00457fe3db3312fb3.jpg" alt="Futbol 3"/>
+                <div class="frase">“El talento gana partidos, el trabajo en equipo campeonatos.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/00/29/41/002941c409571eea7cd54d9acc17c265.jpg" alt="Futbol 4"/>
+                <div class="frase">“Cada gol cuenta una historia.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/88/8c/ca/888ccab7e0a37051c7d737d74d685c55.jpg" alt="Futbol 5"/>
+                <div class="frase">“El fútbol une culturas y corazones.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/a6/21/bd/a621bd04d2be424f587b590ddf93c46a.jpg" alt="Futbol 6"/>
+                <div class="frase">“Nunca subestimes el poder de un balón.”</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN AMOR -->
+    <div class="seccion">
+        <div class="titulo">💖 Amor y Romance</div>
+        <div class="grid">
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/64/a9/ea/64a9ea42c7d136598bc13c6a37b26978.jpg" alt="Amor 1"/>
+                <div class="frase">“El amor verdadero nunca se desgasta.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/5c/b1/9f/5cb19f987610bb2c3892ef4d21e2936c.jpg" alt="Amor 2"/>
+                <div class="frase">“Eres mi razón de sonreír cada día.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/7e/cd/b2/7ecdb2a8b9dd07bb715f831e96e37d83.jpg" alt="Amor 3"/>
+                <div class="frase">“Contigo, todo es mejor.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/13/4d/a2/134da2e397fc36674a6a1fb560464825.jpg" alt="Amor 4"/>
+                <div class="frase">“Amar es encontrar en la felicidad del otro tu propia felicidad.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/82/ca/e9/82cae9e02eee14c9589ac825bf17da5a.jpg" alt="Amor 5"/>
+                <div class="frase">“Cada latido mío late por ti.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/2f/3d/15/2f3d151e4f30e01d5a56e4608c19b987.jpg" alt="Amor 5"/>
+                <div class="frase">“Cada latido mío late por ti amor.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/ce/cf/57/cecf570da20c728968637632d30e9d0f.jpg" alt="Amor 5"/>
+                <div class="frase">“Cada latido es un mar de sentimientos.”</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN AMOR TRISTE -->
+    <div class="seccion">
+        <div class="titulo">💔 Amor Triste</div>
+        <div class="grid">
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/e4/dc/e4/e4dce47ed892e2f0f05f0920510a9015.jpg" alt="Triste 1"/>
+                <div class="frase">“A veces amar duele más que perder.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/0b/5a/20/0b5a20fe38a42899840b5196ed205668.jpg" alt="Triste 2"/>
+                <div class="frase">“Los recuerdos duelen cuando no tienes a quien contarlos.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/87/4f/74/874f7466dd1081809e03f5781a700841.jpg" alt="Triste 3"/>
+                <div class="frase">“El adiós siempre deja cicatrices.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/c5/97/20/c597203afd090015060be4036af87970.jpg" alt="Triste 4"/>
+                <div class="frase">“La soledad enseña lo que nadie más puede.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/a4/a0/c4/a4a0c474fbff5aec6acea2e588da5f07.jpg" alt="Triste 5"/>
+                <div class="frase">“A veces el corazón necesita tiempo para sanar.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/55/6d/2b/556d2b49a713f311a03c5ac130e9da59.jpg" alt="Triste 6"/>
+                <div class="frase">“El amor perdido deja un eco eterno.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/2c/c8/48/2cc848a6ae8ab5b939b8355c31ce6f73.jpg" alt="Triste 7"/>
+                <div class="frase">“Llorar también es una forma de querer.”</div>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/73/69/d2/7369d2aa8ed55a294e188af892caf1f9.jpg" alt="Triste 8"/>
+                <div class="frase">“El corazón recuerda lo que la mente quiere olvidar.”</div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- BOTÓN CENTRADO -->
+<div class="boton-centrado">
+    <h:commandButton value="CLIK PARA VER MAS" onclick="return showLoader();" />
+</div>
+
+<!-- Loader -->
+<div id="loader" style="display:none; border:8px solid #f3f3f3; border-top:8px solid #3498db; border-radius:50%; width:50px; height:50px; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); animation:spin 1s linear infinite; z-index:1000;"></div>
+
+<script>
+function showLoader() {
+    document.getElementById('loader').style.display = 'block';
+    document.body.classList.add('loading');
+
+    // Esperar 3 segundos y luego enviar el formulario JSF
+    setTimeout(function(){
+        // Navegar a Dato3.xhtml
+        window.location.href = 'Dato3.xhtml';
+    }, 2000);
+
+    return false; // Previene el envío inmediato
+}
+</script>
+
+<style>
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+.boton-centrado { text-align:center; margin-top:20px; }
+</style>
+
+
+</h:body>
+</html>
